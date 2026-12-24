@@ -202,6 +202,8 @@ th {
 
     <a href="index.php" class="active">Главная</a>
     <a href="works.php">Мои работы</a>
+    <a href="chats.php">Диалоги</a>
+    <a href="orders.php">Заявки</a>
     <a href="../index.php" target="_blank">Открыть сайт ↗</a>
 </aside>
 

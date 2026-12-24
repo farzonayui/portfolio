@@ -14,7 +14,7 @@ $threeLocal = is_file(__DIR__ . '/../assets/js/vendor/three.min.js') ? url('asse
         <span class="logo__mark" aria-hidden="true"><span><?= e(mb_substr($siteName, 0, 1)) ?></span></span>
         <span class="logo__word"><?= e($siteName) ?></span>
       </div>
-      <a class="btn btn--light" href="<?= e(cfg('site.telegram')) ?>" rel="noopener" id="chat-open">Написать в чат</a>
+      <button class="btn btn--light" type="button" data-chat="order">Оставить заявку</button>
     </div>
 
     <div class="contacts__info">
@@ -36,5 +36,6 @@ $threeLocal = is_file(__DIR__ . '/../assets/js/vendor/three.min.js') ? url('asse
 <script>window.SP_THREE_LOCAL = <?= json_encode($threeLocal) ?>;</script>
 <script src="<?= url('assets/js/viewer3d.js') ?>" defer></script>
 <script src="<?= url('assets/js/main.js') ?>" defer></script>
+<?php require __DIR__ . '/chat_widget.php'; ?>
 </body>
 </html>

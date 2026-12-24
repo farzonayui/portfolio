@@ -12,6 +12,7 @@ $pageTitle = $pageTitle ?? cfg('site.name') . ' — графический ди�
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="<?= url('assets/css/style.css') ?>">
+  <link rel="stylesheet" href="<?= url('assets/css/chat.css') ?>">
 </head>
 <body>
 <a class="skip" href="#works">К работам</a>
@@ -23,7 +24,7 @@ $pageTitle = $pageTitle ?? cfg('site.name') . ' — графический ди�
     <a href="#expo" data-nav="expo">Выставки</a>
     <a href="#about" data-nav="about">Обо мне</a>
     <a href="#contacts" data-nav="contacts">Контакты</a>
-    <a class="nav__cta" href="#contacts">Заказать</a>
+    <a class="nav__cta" href="#contacts" data-chat="order">Заказать</a>
   </nav>
 </header>
 <main id="main">

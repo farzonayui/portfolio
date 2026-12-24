@@ -29,11 +29,6 @@ $error = '';
 $success = '';
 $newFiles = [];
 
-/*
-|--------------------------------------------------------------------------
-| Удаление работы
-|--------------------------------------------------------------------------
-*/
 
 if (
     $_SERVER['REQUEST_METHOD'] === 'POST' &&
@@ -830,6 +825,8 @@ th {
 
     <a href="index.php">Главная</a>
     <a href="works.php" class="active">Мои работы</a>
+    <a href="chats.php">Диалоги</a>
+    <a href="orders.php">Заявки</a>
     <a href="../index.php" target="_blank">Открыть сайт ↗</a>
 
 </aside>
